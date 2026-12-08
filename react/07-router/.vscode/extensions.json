@@ -1,0 +1,16 @@
+{
+  "recommendations": [
+    "biomejs.biome",
+    "bradlc.vscode-tailwindcss",
+    "davidanson.vscode-markdownlint",
+    "dsznajder.es7-react-js-snippets",
+    "formulahendry.auto-rename-tag",
+    "mathematic.vscode-pdf",
+    "ms-vscode-remote.remote-containers",
+    "pkief.material-icon-theme",
+    "shouples-dev.folder-in-new-window",
+    "streetsidesoftware.code-spell-checker",
+    "vscjava.vscode-java-pack",
+    "wasm-fmt.wasm-fmt"
+  ]
+}
